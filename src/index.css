@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+.card img{
+  aspect-ratio: 1/1;
+  /* width: 50%; */
+  max-width: 60%;
+  border-radius: 50%;
+  margin: auto;
+}
+.card{
+  text-align: center;
+  max-width: 250px;
+  border:solid 3px burlywood;
+  border-radius: 10px;
+  box-shadow:5px 5px 5px rgba(0, 255, 0, 0.193);
+  padding: 10px;
+  margin:10px;
+  display:block;
+
+  font-family:"Bree Serif";
+  background: linear-gradient(to top,cyan,purple);
+  color: rgb(2, 51, 76);
+}
+.Student{
+  border: solid 3px rgb(231, 231, 28);
+  border-radius: 10px;
+  box-shadow: 0px 0px 25px red;
+  padding: 20px;
+  font-family: "Bree Serif";
+  max-width: 300px;
+  margin: 30px;
+  background: linear-gradient(to top right,pink,yellow);
+}
+.Student span{
+  color: rgb(222, 144, 0);
+}
+.Counter{
+  font-size: 4em;
+  margin-top: 1em;
+  text-align: center;
+}
+
+.tic{
+  transition: all 1s ease-in-out;
+  /* scale: 0.5; */
+  color:white;
+  background: linear-gradient(to bottom,red,orange)!important;
+}
+.tic span{
+  animation: opa 0.5s 1;
+  
+}
+@keyframes opa {
+  0%,100%{
+    opacity: 0.4;
+    font-size: 32px;
+  }
+  50%{
+    font-size: 16px;
+    opacity: 1;
+  }
+  
+}
+.removal{
+  opacity: 1;
+  background: linear-gradient(to top left,rgb(197, 68, 3),rgb(140, 0, 255)) !important;
+  color:rgb(255, 255, 255);
+}
+.bok{
+  color: rgb(255, 255, 255) !important;
+  /* background:linear-gradient(to bottom, rgb(217, 255, 3),rgb(255, 0, 179)) !important; */
+  background: #cf7dff !important;
+}
